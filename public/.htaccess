@@ -1,0 +1,18 @@
+# .htaccess — این فایل را همراه محتویات پوشهٔ dist در public_html آپلود کنید
+
+# فشرده‌سازی برای بارگذاری سریع‌تر
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript application/json image/svg+xml
+</IfModule>
+
+# کش مرورگر برای فایل‌های استاتیک (js/css با هش در نام‌شان می‌آیند، پس کش طولانی امن است)
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/css "access plus 1 year"
+  ExpiresByType application/javascript "access plus 1 year"
+  ExpiresByType image/svg+xml "access plus 1 year"
+  ExpiresByType text/html "access plus 0 seconds"
+</IfModule>
+
+# اگر آدرس‌دهی (routing) داخلی اضافه کردید و صفحات ۴۰۴ گرفتید، این خط را از حالت کامنت خارج کنید:
+# FallbackResource /index.html
