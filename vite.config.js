@@ -13,5 +13,5 @@ import react from "@vitejs/plugin-react";
 //    (e.g. https://username.github.io/repo/):  base: "/repo/"
 export default defineConfig({
   plugins: [react()],
-  base: "/",
+  base: "/school/",
 });
