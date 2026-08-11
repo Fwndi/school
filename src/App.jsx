@@ -304,7 +304,7 @@ function GatePage({ onEnter, dark, setDark }) {
               </div>
             ))}
           </div>
-          <p className="text-center text-[var(--paper)]/30 text-[11px] mt-5">دبیرستان شهدای مکه — مجهز به سامانهٔ هوشمند حضور و غیاب</p>
+          <p className="text-center text-[var(--paper)]/30 text-[11px] mt-5">دبیرستان شهدای مکه — مدیریت: خانم میرنورالهی — مجهز به سامانهٔ هوشمند حضور و غیاب</p>
         </div>
       </main>
     </div>
