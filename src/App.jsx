@@ -230,10 +230,10 @@ function GatePage({ onEnter, dark, setDark }) {
         <div className="grid md:grid-cols-2 gap-6 mb-10">
           <button
             onClick={() => onEnter("parent")}
-            className="sa-focus group text-right bg-[var(--paper)] sa-ledger rounded-2xl p-7 border border-[var(--rule)] shadow-2xl hover:-translate-y-1 transition-all duration-300"
+            className="sa-focus group text-right bg-[var(--paper)] sa-ledger rounded-2xl p-7 border border-[var(--rule)] shadow-2xl hover:-translate-y-1 hover:shadow-[0_0_30px_rgba(47,111,94,0.35)] transition-all duration-300"
           >
             <div className="flex items-center justify-between mb-4">
-              <div className="w-14 h-14 rounded-2xl bg-[var(--teal)]/10 flex items-center justify-center">
+              <div className="w-14 h-14 rounded-2xl bg-[var(--teal)]/10 flex items-center justify-center group-hover:shadow-[0_0_20px_rgba(47,111,94,0.4)] transition-all duration-300">
                 <UserCircle2 size={28} className="text-[var(--teal)]" />
               </div>
               <span className="sa-stamp text-[var(--teal)] text-[10px] px-2 py-1 font-bold">ورود اولیا</span>
@@ -247,10 +247,10 @@ function GatePage({ onEnter, dark, setDark }) {
 
           <button
             onClick={() => onEnter("admin")}
-            className="sa-focus group text-right bg-[var(--paper)] sa-ledger rounded-2xl p-7 border border-[var(--rule)] shadow-2xl hover:-translate-y-1 transition-all duration-300"
+            className="sa-focus group text-right bg-[var(--paper)] sa-ledger rounded-2xl p-7 border border-[var(--rule)] shadow-2xl hover:-translate-y-1 hover:shadow-[0_0_30px_rgba(200,145,47,0.35)] transition-all duration-300"
           >
             <div className="flex items-center justify-between mb-4">
-              <div className="w-14 h-14 rounded-2xl bg-[var(--gold)]/10 flex items-center justify-center">
+              <div className="w-14 h-14 rounded-2xl bg-[var(--gold)]/10 flex items-center justify-center group-hover:shadow-[0_0_20px_rgba(200,145,47,0.4)] transition-all duration-300">
                 <LayoutDashboard size={28} className="text-[var(--gold-deep)]" />
               </div>
               <span className="sa-stamp text-[var(--gold-deep)] text-[10px] px-2 py-1 font-bold">ورود مدیریت</span>
