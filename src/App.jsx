@@ -218,7 +218,7 @@ function GatePage({ onEnter, dark, setDark }) {
           </div>
 
           <h1 className="text-4xl md:text-5xl font-black text-[var(--paper)] leading-tight mb-3">
-            دبیرستان <span className="text-[var(--gold)]">بنت الهدی</span>
+            دبیرستان <span className="text-[var(--gold)]">شهدای مکه</span>
           </h1>
           <p className="text-[var(--paper)]/50 text-base max-w-lg mx-auto leading-7">
             سامانهٔ هوشمند حضور و غیاب — ثبت لحظه‌ای ورود و خروج با کارت و اثر انگشت
@@ -304,7 +304,7 @@ function GatePage({ onEnter, dark, setDark }) {
               </div>
             ))}
           </div>
-          <p className="text-center text-[var(--paper)]/30 text-[11px] mt-5">دبیرستان فرززانگان — سال تأسیس ۱۳۷۵ — مجهز به سامانهٔ هوشمند حضور و غیاب</p>
+          <p className="text-center text-[var(--paper)]/30 text-[11px] mt-5">دبیرستان شهدای مکه — مجهز به سامانهٔ هوشمند حضور و غیاب</p>
         </div>
       </main>
     </div>
@@ -1283,7 +1283,7 @@ function AdminLoginPage({ onLogin, onExit, dark }) {
             <div className="w-16 h-16 rounded-2xl bg-[var(--gold)]/10 flex items-center justify-center mx-auto mb-4">
               <School size={32} className="text-[var(--gold)]" />
             </div>
-            <h1 className="text-2xl font-bold text-[var(--paper)] mb-1">دبیرستان بنت الهدی</h1>
+            <h1 className="text-2xl font-bold text-[var(--paper)] mb-1">دبیرستان شهدای مکه</h1>
             <p className="text-sm text-[var(--paper)]/50">برای ورود، اطلاعات خود را وارد کنید</p>
           </div>
 
