@@ -220,7 +220,6 @@ function GatePage({ onEnter, dark, setDark }) {
           <h1 className="text-4xl md:text-5xl font-black text-[var(--paper)] leading-tight mb-3">
             دبیرستان <span className="text-[var(--gold)]">شهدای مکه</span>
           </h1>
-          <p className="text-[var(--paper)]/50 text-sm mb-1">مدیریت: خانم میرنورالهی</p>
           <p className="text-[var(--paper)]/50 text-base max-w-lg mx-auto leading-7">
             سامانهٔ هوشمند حضور و غیاب — ثبت لحظه‌ای ورود و خروج با کارت و اثر انگشت
           </p>
